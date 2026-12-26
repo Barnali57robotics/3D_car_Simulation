@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoVision — 3D Sports Car Explorer</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div>
+          <h1>AUTOVISION</h1>
+          <p>INTERACTIVE AUTOMOTIVE EXPERIENCE</p>
+        </div>
+        <span class="badge">● 3D LIVE</span>
+      </header>
+
+      <nav class="toolbar" id="toolbar">
+        <button data-mode="full" class="active">Full Car</button>
+        <button data-mode="exterior">Exterior</button>
+        <button data-mode="interior">Interior</button>
+        <button data-mode="engine">Engine</button>
+        <button data-mode="braking">Braking System</button>
+        <button data-mode="wheels">Wheels</button>
+        <button data-mode="explode">Exploded View</button>
+        <button data-mode="reset">Reset</button>
+      </nav>
+
+      <main class="stage">
+        <div id="canvas-container"></div>
+
+        <div id="loading" class="loading">
+          Loading 3D Sports Car...
+        </div>
+
+        <aside class="info-panel">
+          <div class="tag">COMPONENT EXPLORER</div>
+          <h2 id="part-title">Sports Car</h2>
+          <p id="part-desc">Select a section or click a part on the car to inspect features.</p>
+          <ul id="part-features" class="features"></ul>
+          <div class="hints">
+            <span>Drag to rotate</span>
+            <span>Scroll to zoom</span>
+            <span>Click a component to inspect</span>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

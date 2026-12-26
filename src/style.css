@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #070b14;
+  color: #eef4ff;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.topbar {
+  position: fixed;
+  top: 16px;
+  left: 20px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.topbar h1 {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.topbar p {
+  font-size: 11px;
+  opacity: 0.7;
+  letter-spacing: 1px;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(34, 197, 94, 0.16);
+  border: 1px solid rgba(34, 197, 94, 0.5);
+  color: #86efac;
+}
+
+.toolbar {
+  position: fixed;
+  top: 68px;
+  left: 20px;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.toolbar button {
+  background: rgba(15, 23, 42, 0.82);
+  color: #dbeafe;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.toolbar button:hover,
+.toolbar button.active {
+  background: #ef4444;
+  border-color: #f87171;
+  color: #fff;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#canvas-container {
+  width: 100%;
+  height: 100%;
+}
+
+.loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(7, 11, 20, 0.85);
+  font-size: 16px;
+  z-index: 15;
+}
+
+.loading.hidden {
+  display: none;
+}
+
+.info-panel {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  width: min(360px, calc(100vw - 40px));
+  z-index: 20;
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(10, 16, 30, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  backdrop-filter: blur(12px);
+}
+
+.info-panel .tag {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #93c5fd;
+  margin-bottom: 6px;
+}
+
+.info-panel h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.info-panel p {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.features {
+  list-style: disc;
+  padding-left: 18px;
+  font-size: 12px;
+  color: #e2e8f0;
+  display: grid;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.hints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 11px;
+  opacity: 0.7;
+}
